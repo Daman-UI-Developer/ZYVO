@@ -1,0 +1,254 @@
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Search Filters | ZYVO Guest</title>
+    <link rel="icon" type="image/svg" href="../assets/images/fevicon.svg">
+    <link href="https://site-assets.fontawesome.com/releases/v6.5.2/css/all.css" rel="stylesheet">
+    <link href="../assets/fonts/stylesheet.css" rel="stylesheet" type="text/css" />
+    <link href="../assets/css/animation.css" rel="stylesheet" type="text/css">
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="../assets/css/roundslider.min.css" rel="stylesheet" type="text/css" />
+    <link href="../assets/css/guest.css" rel="stylesheet" type="text/css" />
+    <link href="../assets/css/guest-mobile.css" rel="stylesheet" type="text/css" />
+    <link href="../assets/css/custom.css" rel="stylesheet" type="text/css" />
+    <link href="../assets/css/countrycode-flag.css" rel="stylesheet" />
+    <link href="../assets/css/guest-responsive.css" rel="stylesheet" type="text/css" />
+    <!-- CSS -->
+</head>
+
+<body class="dots-bg">
+    <!-- SEARCH-FILTERS -->
+    <div class="search-filter-wrap">
+        <div class="container-fluid">
+            <form action="">
+                <div class="search-filter-top border-start-0 border-end-0">
+                    <a href="home.html"><i class="fa-regular fa-arrow-left"></i></a>
+                    <div class="search-filter-top-btns">
+                        <label class="search-filter-top-btns-in active">
+                            <input type="reset" value="Clean All">
+                            <i class="fa-solid fa-rotate-left"></i>
+                        </label>
+                        <label class="search-filter-top-btns-in">
+                            <input type="submit" value="Search">
+                            <i class="fa-regular fa-magnifying-glass"></i>
+                        </label>
+                    </div>
+                </div>
+                <div class="search-filter-mid">
+                    <!-- WHERE -->
+                    <div class="search-filter-mid-where">
+                        <div class="search-filter-mid-where-btn">
+                            Where <input id="where-search" type="text" placeholder="Type location...">
+                        </div>
+                        <div class="search-filter-mid-where-list nav-inner-where-list">
+                            <ul>
+                                <li class="where-src-item"><a href="javascript:void(0);"><img
+                                            src="../assets/images/filters/where-icons.svg" alt="">Alaska, US</a></li>
+                                <li class="where-src-item"><a href="javascript:void(0);"><img
+                                            src="../assets/images/filters/where-icons.svg" alt="">California, US</a>
+                                </li>
+                                <li class="where-src-item"><a href="javascript:void(0);"><img
+                                            src="../assets/images/filters/where-icons.svg" alt="">Delaware, US</a></li>
+                                <li class="where-src-item"><a href="javascript:void(0);"><img
+                                            src="../assets/images/filters/where-icons.svg" alt="">Florida, US</a></li>
+                                <li class="where-src-item"><a href="javascript:void(0);"><img
+                                            src="../assets/images/filters/where-icons.svg" alt="">New York, US</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- WHERE -->
+                    <!-- TIME -->
+                    <div class="search-filter-mid-time nav-inner-time">
+                        <div class="search-filter-mid-time-btn">
+                            Time <input type="button" value="Add Time" id="time-search">
+                        </div>
+                        <div class="search-filter-mid-time-list nav-inner-time-list">
+                            <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="pills-dates-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-dates" type="button" role="tab"
+                                        aria-controls="pills-dates" aria-selected="true">Dates</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="pills-hourly-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-hourly" type="button" role="tab"
+                                        aria-controls="pills-hourly" aria-selected="false">Hourly</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="pills-flexible-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-flexible" type="button" role="tab"
+                                        aria-controls="pills-flexible" aria-selected="false">Flexible</button>
+                                </li>
+                            </ul>
+                            <div class="tab-content" id="pills-tabContent">
+                                <div class="tab-pane show active" id="pills-dates" role="tabpanel"
+                                    aria-labelledby="pills-dates-tab">
+                                    <div id="datepicker-2"></div>
+                                </div>
+                                <div class="tab-pane" id="pills-hourly" role="tabpanel"
+                                    aria-labelledby="pills-hourly-tab">
+                                    <div class="hour-slider-wrap">
+                                        <div id="slider"></div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane" id="pills-flexible" role="tabpanel"
+                                    aria-labelledby="pills-flexible-tab">
+                                    <div id="datepicker"></div>
+                                    <div class="time-slot">
+                                        <div class="time-slot-inner">
+                                            <img src="../assets/images/filters/datepicker/time.svg" alt="">
+                                            <select>
+                                                <option value="1">From</option>
+                                                <option value="12:00AM">12:00AM</option>
+                                                <option value="12:30AM">12:30AM</option>
+                                                <option value="1:00AM">1:00AM</option>
+                                                <option value="1:30AM">1:30AM</option>
+                                                <option value="2:00AM">2:00AM</option>
+                                                <option value="2:30AM">2:30AM</option>
+                                                <option value="3:00AM">3:00AM</option>
+                                                <option value="3:30AM">3:30AM</option>
+                                                <option value="4:00AM">4:00AM</option>
+                                                <option value="4:30AM">4:30AM</option>
+                                                <option value="5:00AM">5:00AM</option>
+                                                <option value="5:30AM">5:30AM</option>
+                                                <option value="6:00AM">6:00AM</option>
+                                                <option value="6:30AM">6:30AM</option>
+                                                <option value="7:00AM">7:00AM</option>
+                                                <option value="7:30AM">7:30AM</option>
+                                                <option value="8:00AM">8:00AM</option>
+                                                <option value="8:30AM">8:30AM</option>
+                                                <option value="9:00AM">9:00AM</option>
+                                                <option value="9:30AM">9:30AM</option>
+                                                <option value="10:00AM">10:00AM</option>
+                                                <option value="10:30AM">10:30AM</option>
+                                                <option value="11:00AM">11:00AM</option>
+                                                <option value="11:30AM">11:30AM</option>
+                                                <option value="12:00PM">12:00PM</option>
+                                                <option value="12:30PM">12:30PM</option>
+                                                <option value="1:00PM">1:00PM</option>
+                                                <option value="1:30PM">1:30PM</option>
+                                                <option value="2:00PM">2:00PM</option>
+                                                <option value="2:30PM">2:30PM</option>
+                                                <option value="3:00PM">3:00PM</option>
+                                                <option value="3:30PM">3:30PM</option>
+                                                <option value="4:00PM">4:00PM</option>
+                                                <option value="4:30PM">4:30PM</option>
+                                                <option value="5:00PM">5:00PM</option>
+                                                <option value="5:30PM">5:30PM</option>
+                                                <option value="6:00PM">6:00PM</option>
+                                                <option value="6:30PM">6:30PM</option>
+                                                <option value="7:00PM">7:00PM</option>
+                                                <option value="7:30PM">7:30PM</option>
+                                                <option value="8:00PM">8:00PM</option>
+                                                <option value="8:30PM">8:30PM</option>
+                                                <option value="9:00PM">9:00PM</option>
+                                                <option value="9:30PM">9:30PM</option>
+                                                <option value="10:00PM">10:00PM</option>
+                                                <option value="10:30PM">10:30PM</option>
+                                                <option value="11:00PM">11:00PM</option>
+                                                <option value="11:30PM">11:30PM</option>
+                                            </select>
+                                        </div>
+                                        <div class="time-slot-inner">
+                                            <img src="../assets/images/filters/datepicker/time.svg" alt="">
+                                            <select>
+                                                <option value="1">To</option>
+                                                <option value="12:00AM">12:00AM</option>
+                                                <option value="12:30AM">12:30AM</option>
+                                                <option value="1:00AM">1:00AM</option>
+                                                <option value="1:30AM">1:30AM</option>
+                                                <option value="2:00AM">2:00AM</option>
+                                                <option value="2:30AM">2:30AM</option>
+                                                <option value="3:00AM">3:00AM</option>
+                                                <option value="3:30AM">3:30AM</option>
+                                                <option value="4:00AM">4:00AM</option>
+                                                <option value="4:30AM">4:30AM</option>
+                                                <option value="5:00AM">5:00AM</option>
+                                                <option value="5:30AM">5:30AM</option>
+                                                <option value="6:00AM">6:00AM</option>
+                                                <option value="6:30AM">6:30AM</option>
+                                                <option value="7:00AM">7:00AM</option>
+                                                <option value="7:30AM">7:30AM</option>
+                                                <option value="8:00AM">8:00AM</option>
+                                                <option value="8:30AM">8:30AM</option>
+                                                <option value="9:00AM">9:00AM</option>
+                                                <option value="9:30AM">9:30AM</option>
+                                                <option value="10:00AM">10:00AM</option>
+                                                <option value="10:30AM">10:30AM</option>
+                                                <option value="11:00AM">11:00AM</option>
+                                                <option value="11:30AM">11:30AM</option>
+                                                <option value="12:00PM">12:00PM</option>
+                                                <option value="12:30PM">12:30PM</option>
+                                                <option value="1:00PM">1:00PM</option>
+                                                <option value="1:30PM">1:30PM</option>
+                                                <option value="2:00PM">2:00PM</option>
+                                                <option value="2:30PM">2:30PM</option>
+                                                <option value="3:00PM">3:00PM</option>
+                                                <option value="3:30PM">3:30PM</option>
+                                                <option value="4:00PM">4:00PM</option>
+                                                <option value="4:30PM">4:30PM</option>
+                                                <option value="5:00PM">5:00PM</option>
+                                                <option value="5:30PM">5:30PM</option>
+                                                <option value="6:00PM">6:00PM</option>
+                                                <option value="6:30PM">6:30PM</option>
+                                                <option value="7:00PM">7:00PM</option>
+                                                <option value="7:30PM">7:30PM</option>
+                                                <option value="8:00PM">8:00PM</option>
+                                                <option value="8:30PM">8:30PM</option>
+                                                <option value="9:00PM">9:00PM</option>
+                                                <option value="9:30PM">9:30PM</option>
+                                                <option value="10:00PM">10:00PM</option>
+                                                <option value="10:30PM">10:30PM</option>
+                                                <option value="11:00PM">11:00PM</option>
+                                                <option value="11:30PM">11:30PM</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- TIME -->
+                    <!-- ACTIVITY -->
+                    <div class="search-filter-mid-activity">
+                        <div class="search-filter-mid-activity-btn">
+                            Activity <input type="button" value="Choose Activity" id="activity-search">
+                        </div>
+                        <div class="search-filter-mid-activity-list nav-inner-activity-list">
+                            <ul>
+                                <li class="activity-src-item"><a href="javascript:void(0);">Stays</a></li>
+                                <li class="activity-src-item"><a href="javascript:void(0);">Event Space</a></li>
+                                <li class="activity-src-item"><a href="javascript:void(0);">Photo Shoot</a></li>
+                                <li class="activity-src-item"><a href="javascript:void(0);">Music Video</a></li>
+                                <li class="activity-src-item"><a href="javascript:void(0);">Birthday Party</a></li>
+                                <li class="activity-src-item"><a href="javascript:void(0);">Wedding</a></li>
+                                <li class="activity-src-item"><a href="javascript:void(0);">Meeting</a></li>
+                                <li class="activity-src-item"><a href="javascript:void(0);">Baby Shower</a></li>
+                                <li class="activity-src-item"><a href="javascript:void(0);">Pool</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- ACTIVITY -->
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- SEARCH-FILTERS -->
+    <!-- JS -->
+    <script src="../assets/js/jquery.js" type="text/javascript"></script>
+    <script src="../assets/js/bootstrap.bundle.min.js" type="text/javascript"></script>
+    <script src="../assets/js/roundslider.min.js" type="text/javascript"></script>
+    <script src="../assets/js/countrycode-flag-jquery.min.js"></script>
+    <script src="../assets/js/guest.js" type="text/javascript"></script>
+    <!-- DATEPICKER -->
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/themes/smoothness/jquery-ui.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+    <!-- DATEPICKER -->
+</body>
+
+</html>
